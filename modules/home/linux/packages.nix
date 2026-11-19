@@ -27,7 +27,6 @@
     hledger
     hledger-web
     nom
-    toot
     wgnord # NordVPN over WireGuard; run with sudo
 
     # GUI apps
