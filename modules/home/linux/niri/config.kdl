@@ -31,11 +31,13 @@ input {
     touchpad {
         // off
         tap
-        // dwt
-        // dwtp
+        dwt
+        dwtp
         // drag false
         // drag-lock
-        natural-scroll
+        // natural-scroll   // off deliberately: hyprland.conf disables it for the
+        //                  // touchpad too. Omitting the setting disables it;
+        //                  // this line is niri's default, not a choice.
         // accel-speed 0.2
         // accel-profile "flat"
         // scroll-method "two-finger"
@@ -346,6 +348,8 @@ binds {
     Mod+T hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
     Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Mod+Space repeat=false hotkey-overlay-title="Run an Application: noctalia" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    // Site ULID from firefoxpwa.nix.
+    Mod+G repeat=false hotkey-overlay-title="Open Gemini" { spawn "firefoxpwa" "site" "launch" "01KCBVA8TT21S99XARBKD3GJP0"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
     Mod+Ctrl+Q repeat=false hotkey-overlay-title="Lock the Screen: noctalia" { spawn "noctalia" "msg" "session" "lock"; }
 

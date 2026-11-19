@@ -3,6 +3,7 @@
     # ./dunst.nix - noctalia handles notifications; kept in case that changes.
     ./alacritty.nix
     ./firefox.nix
+    ./firefoxpwa.nix
     ./niri.nix
     ./noctalia
     ./packages.nix
