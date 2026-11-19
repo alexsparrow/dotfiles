@@ -4,7 +4,6 @@
     aerospace
     discord
     firefox
-    iterm2
     slack
     spotify
   ];

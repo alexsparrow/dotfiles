@@ -14,6 +14,7 @@
     xwininfo
 
     # Development
+    claude-code
     gdb
     go
     nodejs
