@@ -24,11 +24,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796031896,
-        "narHash": "sha256-ZrRdodVPR8xX9C350WcIGBKXK1CV8Dui1D3Hc8TY1ns=",
+        "lastModified": 1796034747,
+        "narHash": "sha256-Nl76qXqCx+8gt1n49w571MEAq0l0GKYJArns91bwxVw=",
         "owner": "alexsparrow",
         "repo": "calm",
-        "rev": "c32002ef5c0ce1e741794ab3da6d78cfbce42284",
+        "rev": "2b76e0c122f5e4041b985a67ab9d0666f86e8e95",
         "type": "github"
       },
       "original": {
