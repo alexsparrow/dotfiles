@@ -31,6 +31,7 @@
 
     # GUI apps
     calibre
+    calm # calendar, from the calm flake input via ../../../overlays
     discord
     evince
     ferdium

@@ -17,6 +17,26 @@
         "type": "github"
       }
     },
+    "calm": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796031896,
+        "narHash": "sha256-ZrRdodVPR8xX9C350WcIGBKXK1CV8Dui1D3Hc8TY1ns=",
+        "owner": "alexsparrow",
+        "repo": "calm",
+        "rev": "c32002ef5c0ce1e741794ab3da6d78cfbce42284",
+        "type": "github"
+      },
+      "original": {
+        "owner": "alexsparrow",
+        "repo": "calm",
+        "type": "github"
+      }
+    },
     "cl-nix-lite": {
       "inputs": {
         "flake-parts": "flake-parts",
@@ -454,6 +474,7 @@
     },
     "root": {
       "inputs": {
+        "calm": "calm",
         "emacs-overlay": "emacs-overlay",
         "home-manager": "home-manager",
         "homebrew-bundle": "homebrew-bundle",

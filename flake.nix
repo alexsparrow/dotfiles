@@ -30,6 +30,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    calm = {
+      url = "github:alexsparrow/calm";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # Darwin
     nix-darwin = {
       url = "github:nix-darwin/nix-darwin/master";
