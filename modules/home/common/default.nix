@@ -12,7 +12,10 @@
 
   home.sessionVariables.EDITOR = "vim";
 
-  programs.ratune.enable = true;
+  programs.ratune = {
+    enable = true;
+    package = inputs.ratune.packages.${pkgs.stdenv.hostPlatform.system}.default;
+  };
 
   xdg.configFile."ratune/config.toml" = {
     source = ./ratune/config.toml;
@@ -38,6 +41,7 @@
     ripgrep
     zed-editor
     zip
+    inputs.zotero-mcp.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   home.file.".bin" = {

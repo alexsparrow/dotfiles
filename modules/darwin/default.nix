@@ -21,6 +21,8 @@
   nix.settings.experimental-features = "nix-command flakes";
 
   nixpkgs.config.allowUnfree = true;
+  # Zotero 10.0.4 embeds this end-of-life Firefox runtime.
+  nixpkgs.config.permittedInsecurePackages = [ "firefox-esr-140-bin-unwrapped-140.17.0esr" ];
 
   programs.zsh.enable = true;
 

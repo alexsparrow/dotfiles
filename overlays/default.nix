@@ -6,9 +6,8 @@
   inputs.emacs-overlay.overlays.default
   # pkgs.calm, used by modules/home/{linux/packages,darwin/default}.nix
   inputs.calm.overlays.default
-  # Packages taken from the release channel rather than unstable.
-  (_final: prev: {
-    # Broken on unstable, see NixOS/nixpkgs#568692.
+  # Keep Zotero on the release channel on Linux (NixOS/nixpkgs#568692).
+  (_final: prev: prev.lib.optionalAttrs prev.stdenv.hostPlatform.isLinux {
     inherit (inputs.nixpkgs-stable.legacyPackages.${prev.stdenv.hostPlatform.system}) zotero;
   })
 ]

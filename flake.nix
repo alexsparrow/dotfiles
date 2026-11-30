@@ -4,9 +4,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
 
-    # zotero doesn't build on unstable: firefox-esr-140 was dropped but zotero
-    # 10 still needs it (NixOS/nixpkgs#568692). ./overlays takes zotero from
-    # here instead; drop this input once unstable is fixed.
+    # The Linux Zotero overlay uses this release channel.
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-26.05";
 
     home-manager = {
@@ -18,6 +16,9 @@
       url = "github:acmagn/ratune";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    # Keep upstream's nixpkgs pin: our Python 3.14 fastmcp-slim is marked broken.
+    zotero-mcp.url = "github:54yyyu/zotero-mcp";
 
     # Linux
     nur = {

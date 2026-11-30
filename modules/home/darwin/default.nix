@@ -7,5 +7,6 @@
     firefox
     slack
     spotify
+    zotero
   ];
 }

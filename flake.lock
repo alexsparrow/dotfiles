@@ -430,6 +430,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_6": {
+      "locked": {
+        "lastModified": 1792502884,
+        "narHash": "sha256-IoNisKcGbUjdd45qCqywGMCYmZ5EnkxezvLII0FWwNA=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "02c087f3fe673c9e317f206a627cb6b910336dbe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nur": {
       "inputs": {
         "flake-parts": "flake-parts_2",
@@ -486,7 +502,8 @@
         "nixpkgs": "nixpkgs_5",
         "nixpkgs-stable": "nixpkgs-stable_2",
         "nur": "nur",
-        "ratune": "ratune"
+        "ratune": "ratune",
+        "zotero-mcp": "zotero-mcp"
       }
     },
     "systems": {
@@ -567,6 +584,24 @@
       "original": {
         "owner": "numtide",
         "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "zotero-mcp": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_6"
+      },
+      "locked": {
+        "lastModified": 1795066180,
+        "narHash": "sha256-3YUqN6iEUa9x489mKciJBTgRHZCJGOIGDHjcUYCE7GM=",
+        "owner": "54yyyu",
+        "repo": "zotero-mcp",
+        "rev": "4546756405bd7af07dc32c4b2f8a4b27343032b7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "54yyyu",
+        "repo": "zotero-mcp",
         "type": "github"
       }
     }
