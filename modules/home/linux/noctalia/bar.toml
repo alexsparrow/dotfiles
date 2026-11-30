@@ -2,3 +2,32 @@
 [widget.clock]
 type = "clock"
 format = "{:%a %d %b  %H:%M %Z}"
+
+# The two sites' zones beside local time (which automatic-timezoned keeps
+# current). Labelled by hand: %Z for Manila is "PST", which reads as Pacific.
+[widget.clock_london]
+type = "clock"
+timezone = "Europe/London"
+format = "LDN {:%H:%M}"
+
+[widget.clock_manila]
+type = "clock"
+timezone = "Asia/Manila"
+format = "MNL {:%H:%M}"
+
+[bar.default]
+center = [ "group:clocks" ]
+
+# One capsule around all three, setting them apart from the lanes either side.
+[[bar.default.capsule_group]]
+id = "clocks"
+members = [ "clock", "clock_london", "clock_manila" ]
+fill = "surface_variant"
+padding = 10.0
+widget_spacing = 14
+
+# Media sits first in the end lane and grows towards the centre (220px by
+# default), running into the wider clock group.
+[widget.media]
+type = "media"
+max_length = 160.0
